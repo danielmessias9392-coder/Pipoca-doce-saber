@@ -1,0 +1,6 @@
+{
+  "name": "Pipocas&churros Doce Sabor",
+  "description": "Site institucional da Pipocas&churros Doce Sabor: carrinhos de pipoca gourmet, churros artesanais e batatas crocantes para eventos, festas, casamentos e confraternizações.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
